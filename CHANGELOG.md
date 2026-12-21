@@ -1,5 +1,28 @@
 # Changelog
 
+## 0.6 (2026-12-21)
+
+The month after 0.5, from the same build: who owns what, a desktop to say yes from, and a harder edge around email.
+
+- Lanes: `learn/13-lanes.md` and a new section 0.2 in `configure/COMPANY_RULES.template.md`. Each kind of work has one owner and one lead; a run drafts, tasks and nudges only inside its person's lane and lists the rest as "{Lane}: with {lead}". Cross-lane asks go lead to lead, red alerts go to every owner the same day, a Readouts folder carries one lane's analysis to another's lead, and an optional spending line says what needs more than one owner's yes.
+- The desktop: `learn/14-the-desktop.md`, the `open-loops-hq` skill (`skills/open-loops-hq/`), `build/BUILD_YOUR_DESKTOP.md` and `tasks/open-loops-worker.md`. Say "Sweep" in any chat for a board of quick wins, items others are waiting on, calls only you can make and parked ideas. Buttons add lines to one batch and one Send works it. The app version is one shared page with private per-person storage that starts an on-demand task in each person's own account, with a build paste, gates (including a privacy test with a second person) and the worker prompt.
+- Autopilot (optional): `learn/15-autopilot.md`. Drafts an owner clears by number in a live chat, sent with the send-draft tool so replies stay threaded, and a go-ahead after a set number of working hours for reversible asks in the asker's own lane, both fenced, paused by any owner's word, and listed every week. Started as a two-week trial in the original build.
+- Email that holds up: `learn/16-email-that-holds-up.md`. Send-tool locks (outside the named live-chat exceptions, the only send is a person's own brief; reply and forward blocked org-wide; no self-addressed brief drafts), a body check before every send or draft, two drafting routes (the mail provider's connector, or an optional connector platform on each person's own account that keeps replies threaded, attachments intact and outside pictures out), chat replies as copy blocks with a link, an optional customer-batch exception through a helpdesk (live chat only), and ten house habits the final pass removes.
+- Company rules template: the sections above, plus a write-access line for connectors that can change a system (live chats only), the parked-ideas record, a board-privacy line, and the on-demand worker.
+- `learn/10-what-broke.md`: new tables for lanes and autopilot, email, and the desktop. `learn/questions.md`: six new questions (41 to 46). `build/SELF_CHECK.md`: send-tool and lane checks. `build/BUILD_THIS_FOR_YOUR_ORG.md` asks about lanes and send locks in the interview.
+
+### Upgrading from 0.5
+
+You don't need to rebuild. In this order:
+
+1. Lock the send tools and add the body check to your company rules (section 7). Do this first if your team drafts email.
+2. Add the house habits to section 10.
+3. If you have more than one area of work, write your lanes into section 0.2 and run a week before you judge them.
+4. Upload the `open-loops-hq` skill and start a pinned "Sweep / Open Loops HQ" chat.
+5. Optional, later: the drafting route through a connector platform, customer batches, the desktop app, autopilot.
+
+Have your rules editor make each change and bump the version, as usual.
+
 ## 0.5 (2026-11-17)
 
 - Training: `build/BUILD_YOUR_COURSE.md`, a paste that turns the chapters and your own company rules into a short course (lessons with scenarios, an "explain it like I'm five" fold, a quiz per lesson, a final check, optional tracking), plus what worked in the original build's course. `learn/questions.md` is a starter bank of 40 questions with answers, reasons and sources.

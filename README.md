@@ -2,20 +2,20 @@
 
 A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves.
 
-Version 0.5.
+Version 0.6.
 
 ## What it is
 
-Every person's Claude reads the same company rulebook before it does anything, then that person's own rules, then the task in front of it. Scheduled runs prepare each person's day: a morning brief, the agendas for today's meetings, an evening debrief, and drafts of the messages they owe. Nothing reaches another person until a human sends it. Every claim a draft makes carries a receipt (where it came from and when it was read), and a second Claude that has not seen the draft checks those receipts before anything is marked ready.
+Every person's Claude reads the same company rulebook before it does anything, then that person's own rules, then the task in front of it. Scheduled runs prepare each person's day: a morning brief, the agendas for today's meetings, an evening debrief, and drafts of the messages they owe. Nothing reaches another person until a human sends it. Every claim a draft makes carries a receipt (where it came from and when it was read), and a second Claude that has not seen the draft checks those receipts before anything is marked ready. A board called Open Loops HQ puts everything a person owes and is owed in one place, with a recommendation on each item, so they can clear a dozen items with a few clicks and one Send.
 
 The kit has these parts:
 
 | Folder | What's in it |
 |---|---|
-| `learn/` | Short chapters on how the system works and why each rule exists, plus optional team rituals (a weekly lane board, a monthly all-hands page, pilots), a self-refreshing reference page, and a starter question bank for a course |
+| `learn/` | Short chapters on how the system works and why each rule exists, lanes, the Open Loops HQ desktop, an optional autopilot, a chapter on drafting email that holds up, optional team rituals (a weekly lane board, a monthly all-hands page, pilots), a self-refreshing reference page, and a starter question bank for a course |
 | `configure/` | Templates with `{PLACEHOLDERS}` for your company rules, the open-loops procedure, personal rules, brand rules, project and org instructions, and a data source map |
-| `build/` | The owner's one-paste setup (`BUILD_THIS_FOR_YOUR_ORG.md`), a per-person setup paste, a self-check paste, a first-week checklist, a paste that sets up your house style (`MAKE_IT_LOOK_GOOD.md`), and a paste that builds a short course for your team (`BUILD_YOUR_COURSE.md`) |
-| `tasks/` and `skills/` | The prompt templates for each scheduled run, and the skills they lean on |
+| `build/` | The owner's one-paste setup (`BUILD_THIS_FOR_YOUR_ORG.md`), a per-person setup paste, a self-check paste, a first-week checklist, a paste that sets up your house style (`MAKE_IT_LOOK_GOOD.md`), a paste that builds a short course for your team (`BUILD_YOUR_COURSE.md`), and a paste that builds the Open Loops HQ app (`BUILD_YOUR_DESKTOP.md`) |
+| `tasks/` and `skills/` | The prompt templates for each scheduled run, the on-demand board worker, and the skills they lean on, including the `open-loops-hq` sweep board |
 | `tools/` | A privacy scan to run on your filled-in files before you share them outside the company |
 
 The `ellipses/` folder describes a live call co-pilot that pairs well with the kit.
@@ -50,6 +50,9 @@ These are estimates from one build, not promises.
 4. Give each teammate the setup paste the build produces for them.
 5. Work through `build/FIRST_WEEK.md`. At the end of the week, have everyone run `build/SELF_CHECK.md`.
 6. The week after, build a short course for your team with `build/BUILD_YOUR_COURSE.md`.
+7. Once drafts are flowing, add the `open-loops-hq` skill and have everyone say "Sweep" in a pinned chat (`learn/14-the-desktop.md`). Build the app with `build/BUILD_YOUR_DESKTOP.md` only after the chat board feels routine.
+
+Already running 0.5? See "Upgrading from 0.5" in `CHANGELOG.md`.
 
 ## Claude features used
 

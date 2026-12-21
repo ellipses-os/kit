@@ -341,3 +341,54 @@ Answer: A. This is also why a logo goes in pages as inline markup, not an image 
 - D) "It depends."
 
 Answer: C. A Claude that only agrees is a risk. Ask for the counter case every time it matters.
+
+## Lanes, the desktop and email
+
+**41.** A teammate in operations asks about wording on a product page. The page belongs to the marketing lane. What does their Claude do?
+- A) Drafts the new wording and sends it to the marketing team
+- B) Lists it once as "Marketing: with {lead}" with the link, and drafts nothing for it
+- C) Creates a task for the marketing lead
+- D) Ignores it
+
+Answer: B. Items are placed by subject, not by who asked, and a run drafts only inside its person's lane.
+
+**42.** On the Open Loops HQ board you click Approve on three items and Park on one. When does Claude start working?
+- A) After each click
+- B) When you press Send, which sends all four lines as one batch
+- C) At the next scheduled run
+- D) When you redraw the board
+
+Answer: B. Item buttons only add lines to the batch; Send is the only button that sends.
+
+**43.** You press Approve on a Quick win that is an email. What comes back?
+- A) The email, already sent
+- B) A coded draft in your mail, checked, for you to send
+- C) A task to write the email
+- D) A copy block to paste into chat
+
+Answer: B. The board never sends.
+
+**44.** A scheduled run has no send tool and finishes its morning brief. What should it do with the email?
+- A) Save it as a draft addressed to its owner
+- B) Send it from another connector
+- C) Log "email not sent: no send tool" and rely on the page link
+- D) Post it to team chat
+
+Answer: C. A self-addressed draft looks like a send waiting to happen.
+
+**45.** Claude writes a reply you owe in team chat. What do you get?
+- A) A message posted for you
+- B) A copy block naming the conversation, with a link that opens it
+- C) A draft in your chat app
+- D) An email draft instead
+
+Answer: B. Most chat tools have no drafts Claude can fill, and typing into a compose box risks a send.
+
+**46.** Under the go-ahead rule, a teammate's ask has waited past the set working hours. Which ask still waits for the owner?
+- A) A reversible step in their own lane with their recommended call
+- B) Switching the team's shared checklist template, easy to switch back
+- C) A change to a promotion's price
+- D) Reordering a task list
+
+Answer: C. Prices, promotions and customer-facing claims are never covered.
+

@@ -87,6 +87,33 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | A reference page went stale between monthly edits | A weekday run publishes proven facts and holds the rest (`12-publish-or-hold.md`) |
 | A monthly meeting deck kept showing an old figure and covered numbers nobody acted on | A monthly page built from live data, numbers only as exceptions (`11-team-rituals.md`) |
 
+## Lanes and autopilot
+
+| What broke | What changed |
+|---|---|
+| While one owner was away, runs routed his area's work to whoever was covering, and kept doing it after he came back | Lanes: each kind of work has one owner and one lead, and a run drafts only inside its person's lane (`13-lanes.md`) |
+| Every draft and every teammate's question waited on one busy owner | An optional autopilot trial: drafts he clears by number, and a go-ahead after a set number of working hours, both fenced and listed weekly (`15-autopilot.md`) |
+
+## Email
+
+| What broke | What changed |
+|---|---|
+| A scheduled run sent a reply to an outside vendor, with a teammate copied and the receipts block on top | The only send is a person's own brief to that person; reply and forward are blocked org-wide |
+| Runs with no send tool saved their briefs as drafts addressed to their owners | A run with no send tool logs "email not sent" instead of saving a self-addressed draft |
+| A brief went out with a body that was only a file-handle string | A body check before every send or draft call, and a read-back after |
+| Reply drafts quoted partners' own logos back to them many times over, and the quote came back on every save | A reminder on the red line to remove outside pictures last, and an optional drafting route that doesn't quote them |
+| Chat has no drafts Claude can fill, so chat replies were described instead of written | Every chat reply comes as a copy block with a link to the conversation |
+| Nobody can approve hundreds of single customer emails, and early batches went out from an account outside the rules | Customer batches through a helpdesk: saved list and template, samples approved, 2 first, then batches of 20, every ticket tagged |
+| Drafts carried the same lead-ins, labels and closers in every message, which gave away who drafted them | House habits, removed by the final writing pass |
+
+## The desktop
+
+| What broke | What changed |
+|---|---|
+| Suggestions that lived only at the bottom of a brief lost traction | A sweep that catches them and puts them on one board with a recommendation each (`14-the-desktop.md`) |
+| A first HQ page only copied prompts into a chat, and people found typing "Sweep" faster | The page was retired; the chat board became the default |
+| Approving several items in a chat meant typing and scrolling back for each answer | Buttons add lines to one batch; one Send works the batch; the app shows each result on its item |
+
 ## Not yet solved in our build
 
 Name these in your own rules if they bite you.

@@ -13,7 +13,7 @@ You stay in the chat for the whole build. Claude asks before it creates anything
 
 ---
 
-You are helping me build an operating system for my company on Claude, using the kit attached to this project (or this message). Read these kit files first, in full: `learn/00-start-here.md` to `learn/12-publish-or-hold.md`, every file in `configure/`, `tasks/` and `skills/`, and `build/PER_PERSON_SETUP.md` and `build/SELF_CHECK.md`. If you can't find them, stop and tell me.
+You are helping me build an operating system for my company on Claude, using the kit attached to this project (or this message). Read these kit files first, in full: `learn/00-start-here.md` to `learn/16-email-that-holds-up.md`, every file in `configure/`, `tasks/` and `skills/`, and `build/PER_PERSON_SETUP.md` and `build/SELF_CHECK.md`. If you can't find them, stop and tell me.
 
 GROUND RULES FOR THIS CHAT
 - Never send an email or post a message to anyone, including me. Everything for another person is a file or a draft I send myself.
@@ -34,10 +34,10 @@ Check and report, one line each, then wait:
 PHASE 2: THE INTERVIEW
 Ask in five rounds. After each round, play back what you heard in a short table and let me correct it before moving on.
 A. The company: name, email domain, home time zone, what we do in one line, the owner (me) and who will be the one editor of the company rules, mission and values if we have them written down (quoted exactly; optional).
-B. The people: everyone who will use the system (first name, role, work email, time zone, manager), who organizes which recurring meetings, anyone who prefers one ask per message, anyone who has left and might still show up on invites, outside partners people mention often (role and first name only).
+B. The people: everyone who will use the system (first name, role, work email, time zone, manager), our lanes if we have more than one area of work (`learn/13-lanes.md`: each lane's subjects, owner, lead and who sits in it, and what spending needs more than one owner's yes), who organizes which recurring meetings, anyone who prefers one ask per message, anyone who has left and might still show up on invites, outside partners people mention often (role and first name only).
 C. The tools: mail, file storage, documents, task board (and its projects and sections, which you may read), team chat, meeting transcript sources in order of trust, and for each number we repeat (sales, bookings, active accounts, pipeline, cash, capacity, whatever applies) which tool owns it and which tools only cross-check it. Which tools are owner-zone (payroll, HR, accounting) and which of their read tools a run truly needs.
 D. The rhythm: our workday days and hours, the weekly team meeting (day, time, who runs it), and which runs each person gets. Default: everyone gets morning brief, evening debrief and midday refresh; meeting organizers also get agendas; I get numbers and send check. Propose a company clock from `learn/07-company-clock.md` with each person in their own minute, and let me change it. Then ask whether we want any of the optional team pieces from `learn/11-team-rituals.md` and `learn/12-publish-or-hold.md` (a weekly lane board, a monthly all-hands page, a self-refreshing reference page), and recommend starting without them until the daily runs are settled.
-E. The limits: what must never be automated (for example anything that commits money, messages to certain partners, anything legal or HR), topics that never go in a shared document, who owns each outside relationship, our email signature format, and any words we use for our meetings, targets or reports.
+E. The limits: which tools may write and from whose account, whether we lock the send tools as `learn/16-email-that-holds-up.md` says (recommend yes, before the first draft), what must never be automated (for example anything that commits money, messages to certain partners, anything legal or HR), topics that never go in a shared document, who owns each outside relationship, our email signature format, and any words we use for our meetings, targets or reports.
 
 PHASE 3: FILL THE TEMPLATES
 From my answers, fill:

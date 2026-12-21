@@ -15,6 +15,7 @@ One template per recurring run. Each is a complete, standalone prompt: a schedul
 | `pilot-review.md` | Whoever runs a ritual pilot | After each pilot meeting, then once at the end |
 | `monthly-all-hands.md` | The all-hands owner | A few business days into the month, and meeting morning |
 | `reference-refresh.md` | The owner of a team reference page kept in a repository | Weekdays |
+| `open-loops-worker.md` | Everyone with the Open Loops HQ app; the app creates it | No schedule: on demand |
 
 ## Filling them in
 
@@ -25,6 +26,8 @@ Replace every `{PLACEHOLDER}`. The build (`build/BUILD_THIS_FOR_YOUR_ORG.md`) do
 - `{RUNS_LOG}`, `{RECEIPTS_LOG}`, `{OPEN_LOOPS_DOC}`, `{WORKING_NOTES}`, `{OUTPUTS_FOLDER}`: the person's own documents and folder.
 - `{SHARED_FOLDER}`: the shared folder.
 - `{PROMPT_VERSION}`: today's date plus a letter, for example `2026-03-04a`. Bump it on every change and keep the old version.
+
+`open-loops-worker.md` is different: one shared prompt for everyone, held by the board app, so it has no `{PERSON_*}` placeholders. It uses `{COMPANY_NAME}`, `{BOARD_PAGE_LINK}`, `{STORE_ID}`, `{PRIVATE_PATH_PREFIX}`, `{RULES_EDITOR}`, `{HOME_TIME_ZONE}`, the record names (`{RUNS_LOG}`, `{OPEN_LOOPS_DOC}`, `{RECEIPTS_LOG}`, `{PARKED_DOC}`) and `{LIST YOUR DATA AND BILLING TOOLS}`.
 
 ## The safety limits every template carries
 

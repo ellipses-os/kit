@@ -7,7 +7,10 @@ Claude drafts. People send. This is the line the whole system is built around.
 - A run emails its owner and nobody else. No To, Cc or Bcc to anyone but the owner, ever.
 - Anything meant for another person is a draft in the owner's mail.
 - Runs read chat; they never post to it. In a live chat, Claude gives the text to paste.
-- One named exception at most: a weekly update that posts its owner's status update, which the owner edits before the meeting.
+- One named posting exception at most: a weekly update that posts its owner's status update, which the owner edits before the meeting.
+- Two optional, fenced send exceptions, both live-chat only: customer batches through a helpdesk (`16-email-that-holds-up.md`) and drafts an owner clears by number (`15-autopilot.md`).
+
+For the send-tool locks, the two drafting routes, chat copy blocks, customer batches and the house habits that make drafts read like a person wrote them, see `16-email-that-holds-up.md`.
 
 ## Draft codes
 

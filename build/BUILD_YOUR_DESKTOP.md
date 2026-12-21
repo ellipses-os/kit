@@ -1,0 +1,67 @@
+# Build your desktop (Open Loops HQ app)
+
+The chat board (`skills/open-loops-hq/`) is the desktop in its simplest form. This paste builds the app version: one shared page for the whole company, installed like a desktop app, where each person's board lives in that page's private per-person storage and a click starts a background task in their own account. Read `learn/14-the-desktop.md` first.
+
+## Before you start
+
+- Run the chat board yourself for at least a week. The app changes where the board lives, not what it does, so the board itself should already feel right.
+- Check what your plan's pages (artifacts) can do. The app needs a page that can: keep per-person private data, start the viewer's own on-demand scheduled task, and be installed as a desktop app. If any of these is missing, stay on the chat board.
+- Write down your names for the records it uses: the runs log, open-loops doc, receipts log and parked doc.
+- Plan for one owner of the page. Nobody else gets Edit.
+
+## What gets built
+
+| Piece | What it is |
+|---|---|
+| The page | One shared page. Each person's board, status, batches and settings sit under their own private path. |
+| "Set up my board" | A button that creates one on-demand task in the person's own account, named "Open Loops HQ app worker (runs on demand)", with no schedule, and saves its id. |
+| The worker | That task. Its prompt is `tasks/open-loops-worker.md`, filled in, held in the page. |
+| Sweep and Send | Buttons that fire the person's task with a job message. The task writes the board or the results back to the page. |
+| "Update my worker" | Applies a new prompt version, after your rules editor has reviewed it. |
+| Demo mode | `?demo=1` shows made-up items and touches no connector or store. Screenshots for guides come from here. |
+
+## The paste
+
+Open a new chat in your main Claude project, attach this kit, and paste:
+
+```
+Build our Open Loops HQ app: one shared page for the whole company, as described in learn/14-the-desktop.md and build/BUILD_YOUR_DESKTOP.md in the attached kit. Read those, skills/open-loops-hq/SKILL.md, tasks/open-loops-worker.md and our company rules ({COMPANY_RULES_FILE}, exact title) first.
+
+Before writing code, read what our pages can do (the platform's capability descriptions for data storage, per-user identity, calling scheduled-task tools, dictation and desktop install) and tell me in plain words: whether a per-person private path exists, whether the page's owner can read it, whether it is an access rule or encryption, and the lowest share level at which a teammate can write their own path. If something the design needs is missing, stop and tell me.
+
+Design:
+- One page, me as the only owner. Each person's data under their private path: board, status, batch documents, settings (their worker task's id and prompt version).
+- First open: read their settings; with none, look for their task by exact name; with none, show "Set up my board". That button creates the task with no schedule, saves its id, reads it back, and fixes the model and approval setting to what our rules say, or shows the one step the person does by hand.
+- Sweep fires their task with "job: sweep", a run id and "home: {their private path}". Send writes the batch document first, then fires "job: batch". The page shows status steps as the worker writes them and draws results on each item.
+- Board: the four sections and buttons from the skill (including Work on it), a "Looks settled" list with Close all, "With other leads" as a short list, held items show what they need, dictation on the text boxes, a Guide link in the header.
+- An allow list of user ids in a document only I can write: stage "owner" (me only), then "testers", then "everyone". The page creates a task for nobody outside the current stage.
+- Demo mode at ?demo=1. Values from mail, chats and the store are drawn as text, never as markup. The page never deletes a task and declares only the tools it uses.
+- The worker prompt is tasks/open-loops-worker.md with our names filled in. Write the filled prompt to a project doc for our rules editor to review. Don't create or edit any task from this chat.
+
+Gates, in order. Stop at any that fails and tell me.
+1. Headless tests with the platform stubbed: first open, setup, a sweep, the board drawing, every button, typing kept through a redraw, a batch written and fired, results in place, a held item staying put, demo mode. Zero console errors.
+2. My own proof: I press Sweep, then send one batch with an email quick win, one Park and one My call. Check each from the records: the draft exists with its code, red first line and receipts, and its CODE line is in my runs log; one PARK line was added; the decide result quotes my words.
+3. Privacy with one second person I name. I share the page with them only. They open it, set up and sweep. Check from my account that their path can't be read, and that their page shows only their board. Note how long their sweep ran and ask how their usage moved.
+4. The rules editor has reviewed the worker prompt.
+5. I say "release". I share the page with the company.
+
+At release, write a release note: the link, the setup steps with the exact button names, what gate 3 proved about privacy in plain words, timings, known limits and the demo link. Then a one-page guide for the team from demo mode, and a short email draft to the team with the guide link. Claude drafts; I send.
+```
+
+## Rules lines to add
+
+The 0.6 company rules template already carries these. If you're upgrading from 0.5, have your rules editor add them, in its own words:
+
+- Section 9: the on-demand worker as a named kind of scheduled task. One per person, created by the page's Set up button, no schedule, runs on your scheduled-task model, start and finish lines in the person's runs log. It never sends, and no send exception applies to it. Its prompt changes only through "Update my worker" after review.
+- Section 4: the parked doc as a named record beside the open-loops doc, owned by the person, never shared.
+- Section 10: a person's board is theirs alone: never shared, never written into shared tools, HR, pay and performance items by title only.
+
+## What to tell the team
+
+- What the board saves them, in one line. Lead with that.
+- Setup is four clicks: open the link, Set up, Install, Sweep.
+- It never sends. Approve on an email makes a draft; they still press Send.
+- HR, pay and performance items go to a chat.
+- The privacy line as the release note states it, and that the page's owner can see who opened the page.
+- Sweeps run in the cloud with the laptop closed and take a few minutes.
+- On a phone, or if anything breaks, say "Sweep" in a chat.
