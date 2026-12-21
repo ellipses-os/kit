@@ -2,7 +2,7 @@
 
 A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves.
 
-Version 0.6.
+Version 0.6.1.
 
 ## What it is
 

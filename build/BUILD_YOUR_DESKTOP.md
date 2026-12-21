@@ -35,6 +35,7 @@ Design:
 - Sweep fires their task with "job: sweep", a run id and "home: {their private path}". Send writes the batch document first, then fires "job: batch". The page shows status steps as the worker writes them and draws results on each item.
 - Board: the four sections and buttons from the skill (including Work on it), a "Looks settled" list with Close all, "With other leads" as a short list, held items show what they need, dictation on the text boxes, a Guide link in the header.
 - An allow list of user ids in a document only I can write: stage "owner" (me only), then "testers", then "everyone". The page creates a task for nobody outside the current stage.
+- Results: "detail" shows in a paste box with a Copy button; "notes" shows in a separate box marked "For you only. Not copied, don't paste." Copy never takes the notes. If part of the paste box is highlighted, Copy takes only that part. The page's auto-refresh skips a redraw while text is highlighted, so a selection isn't lost.
 - Demo mode at ?demo=1. Values from mail, chats and the store are drawn as text, never as markup. The page never deletes a task and declares only the tools it uses.
 - The worker prompt is tasks/open-loops-worker.md with our names filled in. Write the filled prompt to a project doc for our rules editor to review. Don't create or edit any task from this chat.
 

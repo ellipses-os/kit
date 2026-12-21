@@ -37,6 +37,8 @@ Item buttons send nothing on their own. Each one adds a line to a batch, and one
 
 A batch is worked as one job: one pass to hand out draft codes, one message per person where items share a recipient, one writing cleanup over all the text, and one receipts check over all the ledgers. Then one result per line comes back: "Draft ready #1215-03", "Reply ready to paste", "Closed with evidence", "Parked", or "Held: {why}" with the question that would let it finish.
 
+Each result keeps two things apart: the text you act on (a reply to paste, a recommendation) and notes meant only for you (the weak step, sources, the check result). Copy takes only the first, so a note never ends up in someone's inbox.
+
 The board never sends. Approve on an email makes a coded draft; you still press Send.
 
 ## Two ways to run it

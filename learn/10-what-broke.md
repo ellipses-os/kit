@@ -112,6 +112,7 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 |---|---|
 | Suggestions that lived only at the bottom of a brief lost traction | A sweep that catches them and puts them on one board with a recommendation each (`14-the-desktop.md`) |
 | A first HQ page only copied prompts into a chat, and people found typing "Sweep" faster | The page was retired; the chat board became the default |
+| A result's Copy button took the private notes along with the reply, so they had to be deleted by hand and could be sent by mistake | Results keep the paste text and the person's notes in separate fields; Copy never takes the notes |
 | Approving several items in a chat meant typing and scrolling back for each answer | Buttons add lines to one batch; one Send works the batch; the app shows each result on its item |
 
 ## Not yet solved in our build

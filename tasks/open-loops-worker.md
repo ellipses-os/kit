@@ -42,7 +42,7 @@ JOB: BATCH (the message has "job: batch", "batch_id: B" and "home: ...")
 3. Work the whole batch as one job:
 - One code pass: read the runs log, today's drafts and today's sent mail once; reserve every code the batch needs in one append, re-read once, then create the drafts and write each CODE line (company rules section 7). With no runs log, a line that needs a draft is "Held: no runs log".
 - An email becomes a draft in the person's own mailbox under company rules section 7 in full: code, red first line, receipts, signature, then re-read the draft. It is never sent.
-- A chat reply is a copy block in the result with the conversation's link. It is never posted.
+- A chat reply is a copy block in the result with the conversation's link: the paste-ready text alone in "detail", everything else in "notes". It is never posted.
 - One message per person where two lines share a recipient.
 - One writing-cleanup pass over all of the batch's text.
 - One blind checker for the whole batch: a separate agent that sees only the ledgers and runs the receipts-gate skill. A FIX goes back once, with only the lines it named. A HOLD is that line's result. Every FIX and HOLD goes in the receipts log.
@@ -52,7 +52,7 @@ JOB: BATCH (the message has "job: batch", "batch_id: B" and "home: ...")
 - An HR, pay or performance item is never worked here: its result is "Held: work this one in a chat".
 Merge a new "step" into HOME/batch-B at each stage.
 4. Merge into HOME/batch-B: {"status":"done","finished": ISO time,"results":[RESULT, one per line, in order]}.
-RESULT = {"n", "id", "title" (copied exactly), "result": a few words ("Draft ready #MMDD-NN", "Reply ready to paste", "Closed with evidence", "Parked", "Recommendation ready", or "Held: {why}"), "detail": the paste-ready text, the recommendation, or for a draft its code, exact subject and first words, "hand": what the person still does by hand, or "", "needs": on a Held result only, the one thing that would let it finish, "link": one helpful link or "", "next": [{"label", "text"}] or []}
+RESULT = {"n", "id", "title" (copied exactly), "result": a few words ("Draft ready #MMDD-NN", "Reply ready to paste", "Closed with evidence", "Parked", "Recommendation ready", or "Held: {why}"), "detail": only what the person acts on: for a chat or task-board reply, the paste-ready text and nothing else; for a work line, the recommendation and its weak step; for a draft, its code, exact subject and first words, "notes": what only the person should read: for a paste-ready reply, its weak step, sources and check result; for a draft, anything beyond its code, subject and first words. Notes never go inside "detail". Use "" when there are none, "hand": what the person still does by hand, or "", "needs": on a Held result only, the one thing that would let it finish, "link": one helpful link or "", "next": [{"label", "text"}] or []}
 If a line needs a judgment call the sources and the person's words don't settle, don't guess: "Held: {why}", "needs" asks the question, and go on with the rest. If the whole job fails, merge {"status":"error","error": one plain line}.
 5. Append "HQ worker batch finished {ISO time}; batch {B}; results: {each line's result}; drafts: {codes}" to the runs log.
 

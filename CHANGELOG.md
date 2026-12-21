@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.1 (2026-12-21)
+
+- Open Loops HQ results now keep the text to paste apart from notes meant only for the person. The worker prompt (`tasks/open-loops-worker.md`) adds a `notes` field and narrows `detail` to what the person acts on; the app build (`build/BUILD_YOUR_DESKTOP.md`) shows notes in a separate box that Copy never takes, copies only a highlighted part when there is one, and skips auto-refresh while text is highlighted; the chat skill keeps notes outside the copy block. Why: Copy took the private notes along with the reply, so they had to be deleted by hand and could be sent by mistake.
+- Upgrading from 0.6: replace your worker prompt with the new text (bump its version, then have everyone press "Update my worker"), and re-upload the `open-loops-hq` skill. Built your app already? Paste the new "Results" line from `build/BUILD_YOUR_DESKTOP.md` into the chat that built it.
+
 ## 0.6 (2026-12-21)
 
 The month after 0.5, from the same build: who owns what, a desktop to say yes from, and a harder edge around email.
