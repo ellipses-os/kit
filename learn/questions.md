@@ -1,6 +1,6 @@
 # Starter question bank
 
-Forty questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
+Fifty questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
 
 All names in the scenarios are invented.
 
@@ -392,3 +392,36 @@ Answer: B. Most chat tools have no drafts Claude can fill, and typing into a com
 
 Answer: C. Prices, promotions and customer-facing claims are never covered.
 
+## The hub (`17-the-hub.md`, `build/HOST_IT_PRIVATELY.md`)
+
+**47.** The hub's "What's new" page says "current as of" a date three weeks ago, but the refresh ran this morning. What's the fix?
+- A) Leave it; the run's email shows the real date
+- B) Show when each page was last checked, or no date at all
+- C) Have someone update the date by hand every Monday
+- D) Remove the "What's new" page
+
+Answer: B. An old date makes people think the whole hub is stale, even when every fact was checked today.
+
+**48.** Your hub sits behind a company sign-in on your own address. Which check catches the gap that's easiest to miss?
+- A) Opening your address in a signed-out browser
+- B) Asking a teammate to try it from home
+- C) Running curl on each of the host's own addresses and getting a redirect to your address, not the page
+- D) Searching for the hub in a search engine
+
+Answer: C. Hosts keep their own addresses alive alongside yours, and those skip the sign-in gate. A browser can be fooled by a redirect script; curl can't.
+
+**49.** A launch page's weekly sales doubled. What should the figures card carry so people don't misread it?
+- A) A bigger font for the new number
+- B) A line of context on what's behind the numbers, such as a batch of review units or a promotion running
+- C) Nothing; numbers speak for themselves
+- D) A note to ask the owner
+
+Answer: B. Without context, a jump reads as demand.
+
+**50.** A teammate wants a new section on the hub. What do they do?
+- A) Edit the page in the repository themselves
+- B) Ask their own Claude to add it
+- C) Send a hub ask to the one chat that edits the hub
+- D) Wait for the weekday refresh to notice
+
+Answer: C. One editor keeps the live version and the last build in step.

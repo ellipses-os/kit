@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.7 (2026-12-21)
+
+The hub, and how to host internal pages for your company only. Earlier releases had the run that keeps a reference page current, but not the step that builds the page or puts it online privately.
+
+- The hub: `learn/17-the-hub.md` and `build/BUILD_YOUR_HUB.md`. A paste that interviews the owner about what the team looks up every day, then builds one internal site with a page per item (products, clients, accounts or projects), a "What's new" page, an optional figures card with a context line, copy blocks for customer-facing answers, and an `ops/` folder holding a facts register, the runbook, held changes, a changelog and receipts. It fills in `tasks/reference-refresh.md` for the hub and walks the owner through hosting. No figures go on the hub until it passes the outside check.
+- Hosting: `build/HOST_IT_PRIVATELY.md`. Three paths (a repository with a host and a sign-in gate, a shared document, or a Claude artifact shared with your organization), step by step for the first, a section on closing the gaps around the gate (the host's own addresses, requests sent straight to the host, old deploys), a host-side check that requires the gate's signed token, and curl checks a browser can't fool. Why: in the original build, the host's main-branch address served the hub's home page, figures included, to anyone who had the address.
+- Course tracking: `build/BUILD_YOUR_COURSE.md`, step 4, option c, now describes automatic tracking based on the original build's: a private sheet, a small web-app script reached only through a host function that passes the gate's verified address, results each person saves in their browser from day one, an admin page where managers see their own reports, and manager sign-offs. The tracking question now comes before the build. Lessons can carry an optional video.
+- `tasks/reference-refresh.md`: checks every fact in the facts register every run, writes a "What's new" line per published change, and sets each page's "Checked" date even when nothing changed, outside the caps.
+- `learn/10-what-broke.md`: four rows on sites and the hub. `learn/questions.md`: four new questions (47 to 50).
+
+### Upgrading from 0.6 or 0.6.1
+
+1. Already host an internal page anywhere? Run the commands in "Checks" (`build/HOST_IT_PRIVATELY.md`) today, before anything else. If any fail, add the host-side check and delete the older deploys.
+2. Already run `tasks/reference-refresh.md`? Paste the new SWEEP and PUBLISH sections into your task and bump its version.
+3. Want a hub? Run `build/BUILD_YOUR_HUB.md` in a new pinned chat. If you already have a reference page, give the chat its repository and it will build around it.
+4. Want automatic course tracking? Host the course with Path A, then run step 4 of `build/BUILD_YOUR_COURSE.md` again and pick option c.
+
 ## 0.6.1 (2026-12-21)
 
 - Open Loops HQ results now keep the text to paste apart from notes meant only for the person. The worker prompt (`tasks/open-loops-worker.md`) adds a `notes` field and narrows `detail` to what the person acts on; the app build (`build/BUILD_YOUR_DESKTOP.md`) shows notes in a separate box that Copy never takes, copies only a highlighted part when there is one, and skips auto-refresh while text is highlighted; the chat skill keeps notes outside the copy block. Why: Copy took the private notes along with the reply, so they had to be deleted by hand and could be sent by mistake.

@@ -76,19 +76,31 @@ Then a final check of 25 to 35 questions drawn from all lessons.
 Show me the full question set as a table I can edit. I'll mark any I want changed.
 
 STEP 3: BUILD (after my yes)
+Before you build, ask me the tracking question in step 4: option c changes how the pages are built.
 Build one page per lesson plus a course home page and a final check page, in our house style:
 - The home page lists the lessons in order with a short line each, and a "Start lesson 1" button.
 - Each lesson page: the scenario, the lesson in short sections, an "explain it like I'm five" fold, a "one thing to remember" card, then the quiz.
+- Optional: a short video in a lesson, if we have one. Keep video files out of the pages themselves; if a file is missing, the player links to where the video is hosted instead.
 - The quiz shows one question at a time, says right or wrong with the reason after each answer, and shows the score at the end. 70% passes. Retakes allowed.
 - The final check opens with a note to take it after the lessons; 80% passes.
 - Pages work on a phone. Keyboard focus is visible. Colors pass contrast.
-Publish each page as a private artifact (or build them as one small static site if I ask), and give me the links in order.
+- From day one, each quiz page saves the person's results in their own browser, so nothing is lost if tracking comes later.
+Publish each page as a private artifact (or build them as one small static site if I ask), and give me the links in order. For option c, build the static site and host it behind a sign-in gate with `build/HOST_IT_PRIVATELY.md`, Path A.
 
-STEP 4: TRACKING (ask me which)
+STEP 4: TRACKING (asked before step 3)
 Offer three options and recommend one for a team our size:
 a. None. People tell their manager their score. Fine under ten people.
 b. A shared sheet. Each quiz page shows a short "copy my result" line (name, lesson, score, date) that the person pastes into a sheet their manager can see.
-c. Automatic. The quiz pages save results to a store that knows who is signed in, if our setup offers one. Only with my explicit go, and never visible to other teammates.
+c. Automatic. The quiz pages save results to a store that knows who is signed in. Only with my explicit go. Only if the course is hosted behind a sign-in gate (`build/HOST_IT_PRIVATELY.md`, Path A); otherwise recommend b. Build it the way the original build did:
+   - A private sheet, "{COMPANY_NAME} course records", in the owner's own folder (not the shared folder), with tabs Results, People, Signoffs, Settings and ReadMe. People lists each person and their manager. Settings lists the admins and the sign-in gate's details.
+   - A small script attached to the sheet, published as a web app, with four actions: record (save a quiz result), me (a person's own results), admin (results for an admin's own reports; the owner sees everyone) and signoff (a manager records a supervised run). A plain GET answers with the script's version, as a health check.
+   - Identity from the gate, never from the page. Every call from the pages (record, me, admin and signoff) goes through a small function on the host (see "Sign-in for course tracking" in `build/HOST_IT_PRIVATELY.md`) that reads the gate's verified address and passes it on with a shared secret, stored as an environment variable on the host, never in the repository. The script ignores any request without that secret. The gate's cookie stays HttpOnly.
+   - A row is marked verified only when the address is at our company domain. me, admin and signoff need a verified address; nobody can sign off their own supervised run.
+   - Results already saved in a person's browser upload the first time they open the course after tracking starts, marked as backfilled and self-reported.
+   - An admin page for managers: each of their reports' lessons, scores and dates, and a button to record a supervised run.
+   - Who sees what: each person sees their own results; each manager sees their own reports; the owner sees everyone. Nobody else. Scores sit close to performance (`learn/08-privacy-zones.md`), so they never go in a shared document.
+   - If lessons unlock in order (each after the previous quiz passes), add a preview link that lets anyone read a locked lesson without recording a quiz. If lessons don't lock, skip it.
+   Give me the script, the host function, the sheet's layout, the deploy steps one at a time, and a test I can run (take a quiz, see a verified row, see it on the admin page; call the script directly without the secret and see it refused). Bump the script's version on every change, and tell me whether a change needs the script redeployed or only the pages.
 
 STEP 5: HAND-OFF
 Give me:

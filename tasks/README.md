@@ -14,7 +14,7 @@ One template per recurring run. Each is a complete, standalone prompt: a schedul
 | `lane-board.md` | The owner of the weekly team meeting, if you use a lane board | The evening before and the morning of |
 | `pilot-review.md` | Whoever runs a ritual pilot | After each pilot meeting, then once at the end |
 | `monthly-all-hands.md` | The all-hands owner | A few business days into the month, and meeting morning |
-| `reference-refresh.md` | The owner of a team reference page kept in a repository | Weekdays |
+| `reference-refresh.md` | The owner of a team reference page or hub kept in a repository (`build/BUILD_YOUR_HUB.md` fills it in) | Weekdays |
 | `open-loops-worker.md` | Everyone with the Open Loops HQ app; the app creates it | No schedule: on demand |
 
 ## Filling them in

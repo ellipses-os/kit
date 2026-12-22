@@ -86,6 +86,10 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | Large sites can exceed what a chat can upload | Keep sites in a repository and deploy from it |
 | A reference page went stale between monthly edits | A weekday run publishes proven facts and holds the rest (`12-publish-or-hold.md`) |
 | A monthly meeting deck kept showing an old figure and covered numbers nobody acted on | A monthly page built from live data, numbers only as exceptions (`11-team-rituals.md`) |
+| A drag-and-drop deploy hung halfway and left a site half-updated | After the first deploy, every change goes through the repository |
+| An old "current as of" date at the top of the hub made people think every page was stale | Pages show the last check, not the first draft (`17-the-hub.md`) |
+| A jump in a launch's figures was read as demand; it was a batch of review units | Every figures card carries a line of context |
+| The host's own branch address served the hub's home page, figures included, with no sign-in | A host-side check that answers only on your own address and only with the gate's signed token, old deploys deleted, tested with curl (`build/HOST_IT_PRIVATELY.md`) |
 
 ## Lanes and autopilot
 

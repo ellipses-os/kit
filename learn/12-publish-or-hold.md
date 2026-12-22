@@ -35,4 +35,4 @@ The run never decides anything that needs judgment. It publishes only what it ca
 - Large sites (videos, big images) may be too large to upload from a chat. Deploy from the repository instead.
 - Turn off preview deploys that would publish branches to public addresses, or keep them behind a sign-in.
 
-Template: `tasks/reference-refresh.md`.
+Template: `tasks/reference-refresh.md`. To build a whole hub for it to keep current, see `17-the-hub.md` and `build/BUILD_YOUR_HUB.md`. To host it for your company only, see `build/HOST_IT_PRIVATELY.md`.

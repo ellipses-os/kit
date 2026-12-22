@@ -24,6 +24,7 @@ Each person has their own Claude, connected to their own mail, calendar, files a
 14. `14-the-desktop.md` Open Loops HQ: one board to say yes from
 15. `15-autopilot.md` cleared lists and the go-ahead rule (optional)
 16. `16-email-that-holds-up.md` sending locks, two drafting routes, chat, customer batches and house habits
+17. `17-the-hub.md` one internal site for the current state of everything the team works on
 
 ## Three promises the system makes
 
