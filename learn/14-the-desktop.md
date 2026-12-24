@@ -2,6 +2,10 @@
 
 Up to version 0.5 the system worked like a command line. You read a brief, then typed "approve 3" or "send the draft to Dana" back into a chat. It worked, but things that lived only at the bottom of a brief lost traction, and every yes cost a typed sentence.
 
+<a href="https://os.ellipsesapp.ai/#board"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/board.webp" alt="The board with made-up items: answers picked on five items, one Send, and the results coming back." width="100%"></a>
+
+[Click through an example board](https://os.ellipsesapp.ai/#board), or [watch the film](https://os.ellipsesapp.ai/videos/open-loops-hq.mp4) (two minutes).
+
 Open Loops HQ is the desktop on top of it: one board showing what you owe, what others are waiting on and the calls only you can make, with Claude's recommended next step on each item. You click, the work happens, and nothing new is tracked. The board reads the records the system already keeps.
 
 ## What's on the board

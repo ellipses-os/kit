@@ -2,6 +2,8 @@
 
 A draft is only as good as the claims a person will act on. Receipts make every such claim traceable, and a blind check makes sure the trace holds before anything is marked ready.
 
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/receipts-gate.webp" alt="A second Claude gets the receipts only, never the draft, and goes back to each source. The result is Pass, Fix or Hold." width="100%">
+
 ## Which claims need a receipt
 
 A claim is load-bearing when someone would act on it:

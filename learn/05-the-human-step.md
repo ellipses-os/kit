@@ -2,6 +2,8 @@
 
 Claude drafts. People send. This is the line the whole system is built around.
 
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/a-draft.webp" alt="Example draft with made-up names: the red block for you on top, the email for the reader below." width="100%">
+
 ## What runs may and may not do
 
 - A run emails its owner and nobody else. No To, Cc or Bcc to anyone but the owner, ever.

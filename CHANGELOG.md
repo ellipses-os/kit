@@ -17,6 +17,7 @@ What the original build added in the three days after 0.7: a faster, more useful
 - Meeting pages (`learn/11-team-rituals.md`, section 12): big news first, bright spots without spin, a sourced thank-you, presenter stand-ins, and the prompt size limit.
 - Changing ads safely (`learn/18-changing-ads-safely.md`, section 0.1, optional): writers and approvers, approval codes tied to one campaign and amount, a claim-and-log gate, monthly caps, previews and a second yes for any spend increase, scheduled runs that only propose, a daily check of every write, and an optional desk app with a master switch. Plus what a review caught before launch.
 - `learn/10-what-broke.md`: nine new rows. `learn/questions.md`: six new questions (51 to 56).
+- Later the same day: a new front page, pictures in chapters 0, 1, 3, 4, 5 and 14, and links to the films. No rule, prompt or template changed, so there is nothing to upgrade.
 
 ### Upgrading from 0.7
 

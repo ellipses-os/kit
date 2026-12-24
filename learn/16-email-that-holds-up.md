@@ -2,6 +2,8 @@
 
 Drafting email is where most teams start, and where most of the system's sharp edges are. This chapter collects what the original build learned after the first month of real drafts: how to lock down sending, which route to draft through, what to do about replies, chat and customer batches, and the habits that make a draft read like a person wrote it.
 
+For the day-to-day version, watch [Your inbox, now](https://os.ellipsesapp.ai/videos/your-inbox-now.mp4), four minutes.
+
 ## Lock down sending first
 
 The promise is "Claude drafts, people send". Write it into the tools, not only the instructions.

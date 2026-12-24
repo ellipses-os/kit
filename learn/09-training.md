@@ -2,6 +2,8 @@
 
 A team adopts the system when each person can explain it in their own words and fix their own setup. Plan for that from day one.
 
+Show people the film first: [Moving your team](https://os.ellipsesapp.ai/videos/moving-your-team.mp4), four minutes.
+
 ## What worked
 
 - One person first. The owner runs the whole system alone for at least a week before anyone else joins. Every rule gets tested on one inbox before it touches the whole team.

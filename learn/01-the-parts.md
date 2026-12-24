@@ -2,6 +2,8 @@
 
 The system has four parts and a shared shelf. The names are short on purpose so people use them out loud.
 
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/how-it-fits.webp" alt="Diagram: sources, rules, runs and you, with the board and files on a shared shelf underneath." width="100%">
+
 ## Sources
 
 The systems that own the facts: your store or billing system, your accounting tool, your calendar, your mail, your meeting transcripts. A source is where a run goes to find out what is true right now. A message about a system ("I pushed it live") is not the source; the system is.

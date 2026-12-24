@@ -2,6 +2,8 @@
 
 Five runs make a weekday. Times below are examples; set your own in the company clock (`07-company-clock.md`).
 
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp" alt="Example company clock: numbers at 5:30 am, agendas at 6:00, morning brief at 7:00, your board all morning, a midday refresh any time, evening debrief at 4:30 pm." width="100%">
+
 ## Numbers (early morning, organizers and owners only)
 
 Yesterday's numbers from every source on the data map, checked before they're written, with a chart against a baseline. A number that fails a check is left blank with the reason. Writes to the owner's storage and, if you want, a copy to the shared folder for people who don't run their own. Sends nothing to anyone else.
