@@ -1,6 +1,6 @@
-<h1 align="center">
+<p align="center">
   <a href="https://os.ellipsesapp.ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. Run your company on Claude. Keep your hand on Send. A sun crosses the workday: numbers at 5:30, agendas at 6:00, morning brief at 7:00, your board all morning, a midday refresh any time, evening debrief at 4:30." width="100%"></picture></a>
-</h1>
+</p>
 
 <p align="center">
   <a href="https://github.com/ellipses-os/kit/releases/latest/download/ellipses-os-kit.zip"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-download.webp" alt="Download the kit" height="47"></a>&nbsp;&nbsp;
