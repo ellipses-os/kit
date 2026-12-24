@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. Run your company on Claude. Keep your hand on Send. A sun crosses the workday: numbers at 5:30, agendas at 6:00, morning brief at 7:00, your board all morning, a midday refresh any time, evening debrief at 4:30." width="100%"></picture>
+  <a href="https://os.ellipsesapp.ai"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. Run your company on Claude. Keep your hand on Send. A sun crosses the workday: numbers at 5:30, agendas at 6:00, morning brief at 7:00, your board all morning, a midday refresh any time, evening debrief at 4:30." width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="learn/00-start-here.md"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-start.webp" alt="Start here" height="47"></a>
 </p>
 
-A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8. The website is [os.ellipsesapp.ai](https://os.ellipsesapp.ai).
+A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.
 
 ## The one-minute tour
 
