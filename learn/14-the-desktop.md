@@ -60,7 +60,7 @@ In the original build a sweep took two to five minutes and a batch about the sam
 
 The app offers two sweep buttons.
 
-- **Quick** brings the list up to date. If the last full read is less than a day old, it carries every item over with its recommendation, drops what's settled, and reads only what's new (with an hour's overlap, so mail that landed during the last sweep isn't missed). It also picks up what time alone adds: an ask that just passed a business day, a task that just came due. In the original build a top-up took about a minute and a half.
+- **Quick** brings the list up to date. If the last full read is less than a day old, it carries every item over with its recommendation, drops what's settled, and reads only what's new (with an hour's overlap, so mail that landed during the last sweep isn't missed). It also picks up what time alone adds: an ask that just passed a business day, a task that just came due. In the original build a top-up took one and a half to four minutes.
 - **Full** reads everything and works out a recommendation for items that lack one, up to a cap. It puts the list on the board first, so you can start working while the recommendations fill in. In the original build it took about ten minutes.
 
 A Quick sweep on a board whose last full read is over a day old reads everything anyway. Two sweeps can't overwrite each other: each checks, right before it writes, whether a newer one has started, and stops if so.
