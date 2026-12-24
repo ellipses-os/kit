@@ -33,6 +33,7 @@ Item buttons send nothing on their own. Each one adds a line to a batch, and one
 | Done already | Claude looks for evidence and closes the loop only if it finds some. |
 | Park | Moves the item to the parking lot with today's date. |
 | Work on it | On an item with no recommendation yet: Claude does the prep and brings one back. |
+| Answer it | On an item where the call turns on something only you know: the board shows the one question, and your answer settles it or shapes the recommendation. |
 | Close all (app) | On the "Looks settled" list: closes each item whose evidence the sweep found. |
 
 A batch is worked as one job: one pass to hand out draft codes, one message per person where items share a recipient, one writing cleanup over all the text, and one receipts check over all the ledgers. Then one result per line comes back: "Draft ready #1215-03", "Reply ready to paste", "Closed with evidence", "Parked", or "Held: {why}" with the question that would let it finish.
@@ -55,6 +56,19 @@ The app is one shared page for the whole company, installed like a desktop app, 
 
 In the original build a sweep took two to five minutes and a batch about the same; the first full sweep took about ten.
 
+#### Two sweeps
+
+The app offers two sweep buttons.
+
+- **Quick** brings the list up to date. If the last full read is less than a day old, it carries every item over with its recommendation, drops what's settled, and reads only what's new (with an hour's overlap, so mail that landed during the last sweep isn't missed). It also picks up what time alone adds: an ask that just passed a business day, a task that just came due. In the original build a top-up took about a minute and a half.
+- **Full** reads everything and works out a recommendation for items that lack one, up to a cap. It puts the list on the board first, so you can start working while the recommendations fill in. In the original build it took about ten minutes.
+
+A Quick sweep on a board whose last full read is over a day old reads everything anyway. Two sweeps can't overwrite each other: each checks, right before it writes, whether a newer one has started, and stops if so.
+
+#### Four boxes (optional)
+
+A tab that sorts the same items into the urgent-important matrix: Do now, Schedule, Hand off and Drop or park, with a one-line reason on each and the one item to start with. Urgent means, for example, money, a customer or security at risk today, a legal or security matter, someone blocked on you, or someone else's date within two working days. Your own missed date doesn't count. Urgent work someone else does goes to Hand off, however important. The boxes are worked out fresh on every sweep, because dates move. In the original build the owner used it alone for a day, then turned it on for the team, with an off switch that hides it at once.
+
 What the app relies on, at the time of writing: pages that can keep per-person private data, that can start the viewer's own scheduled task, and that can be installed as a desktop app. These are newer platform features. Check what your plan offers before you build, and keep the chat board as the fallback.
 
 `build/BUILD_YOUR_DESKTOP.md` is the paste that builds the app, and `tasks/open-loops-worker.md` is the worker prompt it installs for each person.
@@ -62,6 +76,10 @@ What the app relies on, at the time of writing: pages that can keep per-person p
 ## Privacy
 
 A board belongs to one person. It reads their mail, chats and tasks, so it is never shared and nothing from it goes into a shared folder or tool. On the app, each person's data sits under their own private path, which other viewers can't read. Two honest caveats to tell your team: the page's owner can usually see who opened the page and when, and a private path is an access rule, not encryption, so a later version of the page published by its owner could change it. Test privacy with a second real person before you roll it out (the build paste has that step).
+
+## Getting around a busy board
+
+Once boards passed 25 items, people lost their place. What helped: a top bar that stays in view with a jump button and count for each section; a bottom bar that follows the batch; a "Back from Claude" list that shows only results still needing you; a "Tick off" that clears a result from the count without closing anything; and a button key that explains every button and color. A new sweep keeps your picks and half-typed text, matched by title, and drops an Approve if that item's recommendation changed.
 
 ## Why it took two tries
 

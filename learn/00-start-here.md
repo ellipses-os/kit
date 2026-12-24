@@ -20,11 +20,12 @@ Each person has their own Claude, connected to their own mail, calendar, files a
 10. `10-what-broke.md` the failures behind the rules
 11. `11-team-rituals.md` the weekly lane board, the monthly all-hands, and pilots
 12. `12-publish-or-hold.md` keeping a reference page current on its own
-13. `13-lanes.md` who owns which kind of work, and how runs route it
+13. `13-lanes.md` who owns which kind of work, how runs route it, and one acting lead per readout
 14. `14-the-desktop.md` Open Loops HQ: one board to say yes from
 15. `15-autopilot.md` cleared lists and the go-ahead rule (optional)
 16. `16-email-that-holds-up.md` sending locks, two drafting routes, chat, customer batches and house habits
 17. `17-the-hub.md` one internal site for the current state of everything the team works on
+18. `18-changing-ads-safely.md` letting named people change ad campaigns through Claude (optional)
 
 ## Three promises the system makes
 

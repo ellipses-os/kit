@@ -1,6 +1,6 @@
 # Starter question bank
 
-Fifty questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
+Fifty-six questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
 
 All names in the scenarios are invented.
 
@@ -425,3 +425,53 @@ Answer: B. Without context, a jump reads as demand.
 - D) Wait for the weekday refresh to notice
 
 Answer: C. One editor keeps the live version and the last build in step.
+
+## Readouts, handoffs, the desktop and ad changes (`13-lanes.md`, `16-email-that-holds-up.md`, `14-the-desktop.md`, `18-changing-ads-safely.md`)
+
+**51.** A readout in the marketing folder says "pause campaign X". Four people's briefs list it. Who acts on it?
+- A) Whoever reads it first
+- B) All four, and the first draft sent wins
+- C) Only the acting lead named on its second line
+- D) Nobody; readouts are never acted on
+
+Answer: C. Everyone is kept informed; only the acting lead's Claude drafts, tasks or changes anything from a readout.
+
+**52.** Claude tells you to paste a note into another chat. What should the same message include?
+- A) Just the note
+- B) The destination's name, its link and the exact text as its own copy block
+- C) A guess at the chat's link from memory
+- D) A summary of what the note says
+
+Answer: B. When the link can't be found, it says "link not found" instead of guessing.
+
+**53.** A tool estimates a competitor's monthly visits. How can a readout use that number?
+- A) As the competitor's size
+- B) To show direction over time, labeled estimate
+- C) To work out the competitor's revenue for the owners' meeting
+- D) Not at all
+
+Answer: B. A traffic estimator shows direction, never size. A size claim needs dated, labeled signals, and any figure worked out from them says "estimate, don't quote".
+
+**54.** Your board's last full read was 30 hours ago. You press Quick. What happens?
+- A) It tops up the old board
+- B) It reads everything, because the last full read is over 24 hours old
+- C) It refuses to run
+- D) It works out every recommendation
+
+Answer: B. Quick tops up only a board whose last full read is less than a day old.
+
+**55.** In the four boxes, an urgent item whose work a teammate will do goes in which box?
+- A) Do now
+- B) Schedule
+- C) Hand off
+- D) Drop or park
+
+Answer: C. Urgent work someone else does is Hand off, however important it is.
+
+**56.** On the ad desk app, a writer wants to raise a campaign's budget with an approval code issued for a different campaign. What happens?
+- A) The raise goes through, since the code is approved
+- B) It's refused: a code is tied to one request, one campaign and its planned monthly spend
+- C) It goes through if under the cap
+- D) The app asks the writer to confirm twice
+
+Answer: B. A code works only for its own request, campaign and planned monthly spend.

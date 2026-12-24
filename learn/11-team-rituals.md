@@ -38,6 +38,14 @@ A monthly all-hands that walks through every number becomes long and flat, and t
 
 Template: `tasks/monthly-all-hands.md`.
 
+## Things the weekly page added later
+
+- **Big news first.** Company-wide announcements and new tools go in a short "Spotlight" right after the opener, not in the notices at the end, where they fell flat. A few screens at most, one ask with its date, and the meeting's end time doesn't move: if it would, the lowest-priority topic drops to the quick round.
+- **Bright spots without spin.** A strip that checks the same fixed list of measures every week (repeat customers, discount rate, average order, conversion, sales week over week, and so on) and shows up to three that improved past a set line (5% in the original build) on the same dates last year. Rules: say where the business stands first, even when it's behind; same dates and source on both sides; no causes unless a test shows one; a related number pointing the other way goes in the receipts and the build email (orders up while returns rose sharply, for example); never margin, cash, pay or a person's name; the same card two weeks running at most. When nothing qualifies, the strip says "No clear bright spot in the numbers this week. Who has one?" and the host asks the room.
+- **A thank-you for the person nobody thinks of.** People already give kudos out loud. With no "Kudos:" line in the notes, the run may suggest one thank-you, for finished work from the last seven days that a teammate named in an open team meeting, the person's own work sent to a group, or a task comment shows they did. A closed task alone isn't enough. Never a count of tasks, messages or hours; never from a one-to-one, an owners' meeting or a direct message; never about leave, health, pay or performance; never an owner; someone who hasn't had one recently. The build email gives its receipt and says "suggested by the run". A person's own words always replace it.
+- **Check each card's presenter.** Before building, check who presents each topic. If they're out that day (only that they're out, never why), the card says "Stand-in:" and names who covers.
+- **A prompt has a size limit.** A scheduled task's prompt has a length limit (64 KB on the original build's plan at the time of writing; check yours). Long-running meeting prompts grow past it; when a save is refused, take out history notes that no longer steer the run before cutting rules.
+
 ## Changing a ritual: a pilot with a decision rule
 
 Changing how the team meets is a people decision, so treat it like an experiment with the answer written down first.

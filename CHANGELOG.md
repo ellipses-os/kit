@@ -1,5 +1,29 @@
 # Changelog
 
+## 0.8 (2026-12-24)
+
+What the original build added in the three days after 0.7: a faster, more useful Open Loops HQ, one acting lead per readout, links on every handoff, an honest rule for sizing competitors, one standard model for scheduled tasks, meeting-page additions, and an optional way to let named people change ad campaigns through Claude.
+
+- Open Loops HQ, second version (`tasks/open-loops-worker.md`, `build/BUILD_YOUR_DESKTOP.md`, `skills/open-loops-hq/SKILL.md`, `learn/14-the-desktop.md`):
+  - Two sweeps. Quick tops up a board whose last full read is under a day old: it carries items and recommendations over, matched by title, reads only what's new with an hour's overlap, and picks up what time alone adds. Full puts the list on the board first, then fills in recommendations, with up to a set number of read-only helpers. Two sweeps can't overwrite each other.
+  - Only the sweep's own sources count toward a full read.
+  - Questions: an item whose call turns on something only the person knows carries the one question that would settle it, with an Answer it button.
+  - Four boxes (optional): the same items sorted into Do now, Schedule, Hand off and Drop or park, by a written rule, with the one item to start with and an off switch.
+  - Getting around: jump bar, Back from Claude, Tick off, a button key, and picks kept across sweeps.
+- One acting lead per readout (`configure/COMPANY_RULES.template.md` 0.2, `learn/13-lanes.md`, `tasks/morning-brief.md`): a readout's second line names the one person who acts on it, the line travels with it, and everyone else's Claude treats it as reading material. Plus how to make a weekly readout get read.
+- Handoffs carry their link (section 7, `learn/16-email-that-holds-up.md`): the destination's name, its link and the exact text, and "link not found" instead of a guess.
+- Estimates about other companies (section 1, `configure/DATA_SOURCE_MAP.template.md`): a traffic or revenue estimator shows direction, never size; a platform's own report replaces it where both exist.
+- Model and effort (section 9): one standard model for scheduled tasks; move one lower-stakes task first when a new model comes out, and retest old settings.
+- Meeting pages (`learn/11-team-rituals.md`, section 12): big news first, bright spots without spin, a sourced thank-you, presenter stand-ins, and the prompt size limit.
+- Changing ads safely (`learn/18-changing-ads-safely.md`, section 0.1, optional): writers and approvers, approval codes tied to one campaign and amount, a claim-and-log gate, monthly caps, previews and a second yes for any spend increase, scheduled runs that only propose, a daily check of every write, and an optional desk app with a master switch. Plus what a review caught before launch.
+- `learn/10-what-broke.md`: nine new rows. `learn/questions.md`: six new questions (51 to 56).
+
+### Upgrading from 0.7
+
+1. Open Loops HQ app: load the new worker prompt (it adds placeholders `{MAX_FULL_ITEMS}` and `{MAX_HELPERS}`), have your rules editor review it, then build the two sweep buttons, Answer it and, if you want it, the Four boxes tab, from the updated design list in `build/BUILD_YOUR_DESKTOP.md`. Each person clicks Update my worker once. Chat board only: upload the updated skill.
+2. Rules: add "One acting lead per readout" and the Readouts folder wording in Routing rule 1 (0.2), "Handoffs carry their link" (7), "Estimates about other companies" (1), the model line and the on-demand worker's two sweeps (9), and, if you use them, Bright spots and Thank-yous (12). Add the readouts lines to each morning brief prompt.
+3. Ad writes: only if you want them, and only after reading chapter 18. Everything else stays read-only.
+
 ## 0.7 (2026-12-21)
 
 The hub, and how to host internal pages for your company only. Earlier releases had the run that keeps a reference page current, but not the step that builds the page or puts it online privately.

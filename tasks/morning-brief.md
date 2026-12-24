@@ -14,6 +14,7 @@ READ
 2. "{OPEN_LOOPS_DOC}", "{WORKING_NOTES}", and today's CODE, WRITE, DROPPED and AUTOCLOSE lines in the runs log.
 3. Today's calendar. For each meeting: the agenda link (Agendas/{today}/ in {SHARED_FOLDER}, the organizer's "Live page:" link), or for a two-person meeting the agenda page linked in the invite.
 4. A fresh task board query of {PERSON_NAME}'s incomplete tasks: overdue, due today, due in the next 2 business days.
+5. If lanes are on (company rules 0.2): files created since this brief's previous run in each Readouts/{lane}/ folder {PERSON_NAME} can open.
 
 DO
 - Record each new loop once in "{OPEN_LOOPS_DOC}" under company rules section 4. Messages are tracked by drafts, waits by watch lines, and only real work or decisions become tasks, created only for {PERSON_NAME}.
@@ -27,6 +28,7 @@ WRITE THE BRIEF
 Sections, in order, each item with its source link:
 - HOLD and CONTRADICTIONS (only if any)
 - FIRST THREE: the three things that matter most today, with the call you'd make on each
+- READOUTS (only if any): each new readout's file name, headline, acting line ("ACTING LEAD: you." when it's {PERSON_NAME}) and link. Draft, task and nudge nothing from a readout here; the acting lead can ask for that in a chat.
 - MEETINGS: today's meetings with agenda links (pages, never raw files)
 - I OWE: drafts ready (by code and subject), messages to write, work to do
 - OWED TO ME: watch lines, with any nudge draft ready

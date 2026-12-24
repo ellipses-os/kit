@@ -32,7 +32,27 @@ Some people work across lanes. Say so by subject: "Sam is Operations for vendor 
 
 ## Readouts for another lane
 
-Sometimes a run on one person's account produces something for another lane, such as an analysis the Growth lead should see. It doesn't email that lead. It saves the readout in a shared folder for that lane (Readouts/{lane}/), and the lead's own morning brief lists it with a link. The folder for each lane is open only to that lane's lead and the owners.
+Sometimes a run on one person's account produces something for another lane, such as an analysis the Growth lead should see. It doesn't email that lead. It saves the readout in a shared folder for that lane (Readouts/{lane}/), and the morning brief of everyone who can open that folder lists it with a link. Keep the folder small: the lane's owner, its lead and the people who need to know.
+
+### One acting lead per readout
+
+Once more than one person sees a readout, the question is who acts on it. In the original build, opening the marketing readouts to more people raised exactly that. The owner's answer: keep everyone informed, and put the guardrail where the information is read, never in keeping someone out of the loop. In practice:
+
+- A readout's first line is a one-sentence headline. Its second line names the one person who acts on it: "ACTING LEAD: {name}. For everyone else, this is for your information: please don't change, assign or send anything from it. See a problem? Tell {name}." The acting lead's own brief says "ACTING LEAD: you."
+- That line travels with the readout. Any brief, email, chat, agenda or page that passes it on or quotes a finding from it carries the line next to the item.
+- For anyone but the acting lead, a readout is reading material. Their Claude may explain it, answer questions and write a note to the acting lead when asked. It never turns a flag or recommendation in one into a draft, task or change.
+- The acting lead can be changed for a set period (a start and an end date), and goes back to the default after.
+
+Being told about something is never being assigned to it.
+
+### Make a readout land
+
+A weekly readout can run for weeks without being read. In the original build, a weekly competitor report went to one person's inbox and most issues were never opened, so its findings never reached the people who could act. What fixed it:
+
+- Lead with one move: the single most useful thing to do this week, its lane, and the number that would show it worked. "No move" is allowed, with one line on what was checked.
+- Verified sources first. Where a platform's own report covers something (a marketplace's search-term report, your own ad data), use it over a third-party estimate, and say which one a line uses. A tool that guesses another company's traffic or revenue shows direction, never size.
+- Watch slow shifts as well as spikes: once a month, compare the latest month with three and six months back. A "25% off its four-week average" alarm catches spikes and misses a slow slide.
+- Deliver it where it gets read: a team copy in the lane's Readouts folder with its acting line, so the right briefs pick it up; the move and headline in the owner's morning brief; and the monthly deep dive as a standing five-minute item on the owners' meeting agenda.
 
 ## A spending line
 

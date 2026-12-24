@@ -57,6 +57,12 @@ Most chat tools have no draft Claude can fill. So every chat message Claude writ
 
 Briefs that list a chat reply someone owes use the same format, so the reply is one copy and one paste away.
 
+## Handoffs carry their link
+
+When Claude tells someone to paste or take something elsewhere ("paste this into the hub chat", "add this to the task"), the same message gives the destination's name, its link and the exact text as its own copy block, in that order. A note written for another chat starts "Deliver to: {name}, {link}". In the original build, hunting for the right chat cost time and invited pasting into the wrong one.
+
+Two details matter. A link to a Claude chat comes from past-chat search or a list of chat links the person keeps, never from memory; when it can't be found, Claude says "link not found" instead of guessing. And a Claude chat link opens only for its owner, so a teammate gets the document, page or space link instead.
+
 ## Customer batches (optional)
 
 Nobody can approve hundreds of single customer emails. If you send one-off notices or a recurring outreach through a helpdesk, allow it as the one named exception to "Claude drafts", and only when all of these hold:

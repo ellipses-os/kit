@@ -37,6 +37,9 @@ Every placeholder is in `{CURLY_CAPS}`. The ones used across files:
 | `{OPEN_LOOPS_DOC}` | Each person's open loops document | Open loops |
 | `{WORKING_NOTES}` | Each person's working notes document | Working notes |
 | `{OUTPUTS_FOLDER}` | Each person's own outputs folder | Claude Outputs |
+| `{STANDARD_MODEL}` | The model your scheduled tasks run on unless a task names another | The newest model your plan offers, once tested on one task |
+
+Optional sections carry their own placeholders (for example `{CAPS}`, `{RAISE_CAP}` and `{WINDOW_HOURS}` in "Ad account writes", `{TRACKER}` in section 1, `{THRESHOLD}` in section 12). Fill them in or delete the section.
 
 ## Before you publish your company rules
 

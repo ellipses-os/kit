@@ -96,6 +96,8 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | What broke | What changed |
 |---|---|
 | While one owner was away, runs routed his area's work to whoever was covering, and kept doing it after he came back | Lanes: each kind of work has one owner and one lead, and a run drafts only inside its person's lane (`13-lanes.md`) |
+| Opening a lane's readouts to more people raised the question of who acts on them | One acting lead per readout, named on its second line; everyone else's Claude treats it as reading material (`13-lanes.md`) |
+| A weekly competitor report went to one inbox and most issues were never opened | Lead with one move, verified sources first, a team copy in the lane's Readouts folder, and a standing item on the owners' agenda |
 | Every draft and every teammate's question waited on one busy owner | An optional autopilot trial: drafts he clears by number, and a go-ahead after a set number of working hours, both fenced and listed weekly (`15-autopilot.md`) |
 
 ## Email
@@ -109,6 +111,7 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | Chat has no drafts Claude can fill, so chat replies were described instead of written | Every chat reply comes as a copy block with a link to the conversation |
 | Nobody can approve hundreds of single customer emails, and early batches went out from an account outside the rules | Customer batches through a helpdesk: saved list and template, samples approved, 2 first, then batches of 20, every ticket tagged |
 | Drafts carried the same lead-ins, labels and closers in every message, which gave away who drafted them | House habits, removed by the final writing pass |
+| People hunted for the right chat to paste a note into, and sometimes picked the wrong one | Handoffs carry the destination's name, link and the exact text; a chat link comes from search, never from memory |
 
 ## The desktop
 
@@ -118,6 +121,17 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | A first HQ page only copied prompts into a chat, and people found typing "Sweep" faster | The page was retired; the chat board became the default |
 | A result's Copy button took the private notes along with the reply, so they had to be deleted by hand and could be sent by mistake | Results keep the paste text and the person's notes in separate fields; Copy never takes the notes |
 | Approving several items in a chat meant typing and scrolling back for each answer | Buttons add lines to one batch; one Send works the batch; the app shows each result on its item |
+| A sweep that worked out every recommendation took about ten minutes, and the board showed nothing until it was done | Two sweeps: Quick tops up a recent board in about a minute and a half; Full puts the list on the board first and fills in recommendations after |
+| One sweep logged a repository it couldn't reach as a failed source and another didn't, so the same board was a full read once and not the next time | Only the sweep's own sources count toward a full read; anything else an item depends on goes in that item's weak step |
+| Items whose call turned on something only the person knew sat with no recommendation and nothing to press | The item carries the one question that would settle it, with an Answer it button |
+| Boards past 25 items were hard to move around | A top bar with jump buttons, a Back from Claude list, Tick off, a button key, and picks kept by title across sweeps |
+
+## Ad accounts
+
+| What broke | What changed |
+|---|---|
+| A review of the ad desk app before launch found approvals trusting the page's idea of who was signed in, an approval code not tied to its campaign or amount, and no OK needed to undo someone's change | Every change and approval checks the writer's own login; a code is tied to one request, campaign and monthly amount; undoing someone's change asks who gave the OK (`18-changing-ads-safely.md`) |
+| Open budgets added up far above the new monthly caps, so on day one the app would have refused every turn-on and raise | Reconcile open budgets with the caps before moving the master switch past Pause only |
 
 ## Not yet solved in our build
 

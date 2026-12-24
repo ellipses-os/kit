@@ -23,6 +23,7 @@ Which source owns which number. Fill one line per number people repeat. A connec
 - Rates used for planning come from the primary source, never from a cross-check tool.
 - Check a feed's freshness before pulling from it. A stale feed is a failed check.
 - A failed check leaves the number blank with the reason. Never fill it with an estimate.
+- A tool that guesses another company's traffic or revenue shows direction, never size. Where a platform's own report covers the same thing, use that and say so.
 
 ## Checks a run makes before writing any number
 

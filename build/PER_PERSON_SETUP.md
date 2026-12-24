@@ -44,7 +44,7 @@ The prompts:
 
 {FILLED TASK PROMPTS, ONE PER RUN}
 
-After each one, tell me to open its settings and (1) set the approval mode to approve automatically, if our organization allows it, (2) check the model is {MODEL}, (3) check its connectors include what it needs. If you can't create scheduled tasks here, give me each prompt as a file and the settings to enter on the Scheduled page.
+After each one, tell me to open its settings and (1) set the approval mode to approve automatically, if our organization allows it, (2) check the model is {STANDARD_MODEL}, (3) check its connectors include what it needs. If you can't create scheduled tasks here, give me each prompt as a file and the settings to enter on the Scheduled page.
 
 STEP 6: TEST
 Have me run my evening debrief once by hand. When it's done, read my runs log and tell me: did it log a start and a finish, which rules version it read, and did an email reach me. If anything failed, help me fix it.
