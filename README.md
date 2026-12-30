@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
+
 <p align="center">
   <a href="https://os.ellipsesapp.ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. The operating system your company never had. Right now it runs on inboxes, memory and whoever spoke last. Say it once, it stays said: a promise made out loud on Tuesday shows up in two evening debriefs, a chat message on Wednesday changes a detail, Thursday's morning brief flags it, and on Friday the item closes with the sent email as proof." width="100%"></picture></a>
 </p>
@@ -7,12 +9,6 @@
   <a href="https://os.ellipsesapp.ai/#board"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-board.webp" alt="Try the live board" height="47"></a>&nbsp;&nbsp;
   <a href="learn/00-start-here.md"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-start.webp" alt="Start here" height="47"></a>
 </p>
-
-## The one-minute tour
-
-https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
-
-## What it is
 
 **A free operating system for a small company, run on Claude.** It catches what gets said in meetings, email and chat, gives every promise an owner, and checks the facts before anyone acts. Your people make the calls and press Send. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.1.
 
