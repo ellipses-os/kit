@@ -28,7 +28,7 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | Rapid automated searches tripped a site's rate limit | Space requests out, cap them per run, and stop the moment a check appears; never try to get around it |
 | A search of a downloaded document found nothing because the text came back encoded | Read documents with a tool that returns plain text; "not found" in undecoded text is no answer |
 | The low-stock warning lived inside a daily brief, and an item got close to running out while its status said "OK", because the status counted stock on order with no ship date | A warning that costs money gets its own email, and no date means not coming (`03-daily-rhythm.md`) |
-| A scheduled task couldn't use a connector added after the task was created, and turning the task on again didn't add it | Create the task again, check that it lists the connector, then turn the old one off |
+| A scheduled task couldn't use a connector added after the task was created, and turning the task on again didn't add it | Create the task again, check that it lists the connector, turn the old one off, and read the first run to confirm the connector worked |
 | An inbox filter that skipped a noisy vendor also skipped its one useful kind of alert | One separate search for that alert's exact subject; the sender stays filtered everywhere else |
 | A daily run couldn't save one of its files because it was over the storage connector's upload limit | Split large files before saving, and check the saved sizes |
 

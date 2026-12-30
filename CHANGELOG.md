@@ -15,7 +15,7 @@ What the original build learned in the five days after 0.8. No new chapters, and
 
 ### Upgrading from 0.8
 
-1. Added a connector since you set up your scheduled tasks? Open each task that needs it and check that it's listed.
+1. Added a connector since you set up your scheduled tasks? Open each task that needs it, check that it's listed, and read its next run to confirm it worked.
 2. If you draft through a connector platform, add the thread ID line to your rules (section 7).
 3. Add "Connectors in scheduled tasks" (9) and, if they fit, "Alarms" (9) and "Tools with seats" (1).
 4. Optional: add the alert line to your morning brief prompt, and the live-page check to your refresh.
