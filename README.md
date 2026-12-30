@@ -8,6 +8,12 @@
   <a href="learn/00-start-here.md"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-start.webp" alt="Start here" height="47"></a>
 </p>
 
+## The one-minute tour
+
+https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
+
+## What it is
+
 **A free operating system for a small company, run on Claude.** It catches what gets said in meetings, email and chat, gives every promise an owner, and checks the facts before anyone acts. Your people make the calls and press Send. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.1.
 
 ## What falls between good people
@@ -27,10 +33,6 @@ Everyone can do their own job well and the company still drops things, because n
 > Founder of an advertising agency, early adopter, December 2026
 
 [See what changed in three of our own meetings](https://os.ellipsesapp.ai/#meetings).
-
-## The one-minute tour
-
-https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
 
 ## One board for everything you owe
 
