@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://os.ellipsesapp.ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. Run your company on Claude. Keep your hand on Send. A sun crosses the workday: numbers at 5:30, agendas at 6:00, morning brief at 7:00, your board all morning, a midday refresh any time, evening debrief at 4:30." width="100%"></picture></a>
+  <a href="https://os.ellipsesapp.ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero-still.webp"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/hero.webp" alt="Ellipses OS. The operating system your company never had. Right now it runs on inboxes, memory and whoever spoke last. Say it once, it stays said: a promise made out loud on Tuesday shows up in two evening debriefs, a chat message on Wednesday changes a detail, Thursday's morning brief flags it, and on Friday the item closes with the sent email as proof." width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -8,11 +8,47 @@
   <a href="learn/00-start-here.md"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-start.webp" alt="Start here" height="47"></a>
 </p>
 
-A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.1.
+**A free operating system for a small company, run on Claude.** It catches what gets said in meetings, email and chat, gives every promise an owner, and checks the facts before anyone acts. Your people make the calls and press Send. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.1.
+
+## What falls between good people
+
+Everyone can do their own job well and the company still drops things, because nobody's job is to watch the space in between.
+
+| You've probably heard | What changes | How it works |
+|---|---|---|
+| **"I thought you had that."** | Every promise gets one owner, and closes when there's proof | [One loop, one tracker](learn/06-one-loop-one-tracker.md) |
+| **"Wait, I already handled that."** | Each kind of work has one lead, and each person's Claude drafts only in their own lane | [Lanes](learn/13-lanes.md) |
+| **"Why are we talking about this?"** | Agendas are built from what's open, late or changed, and anyone on the invite can add to them | [Team rituals](learn/11-team-rituals.md) |
+| **"Is that number right?"** | Every figure says where it came from and when it was read, and a second Claude goes back to check | [Receipts](learn/04-receipts.md) |
+| **"How long has it been like that?"** | Scheduled runs look every working day, including the weeks when nobody has time to | [The daily rhythm](learn/03-daily-rhythm.md) |
+
+> "Honestly, this system has changed the way we have operated. It's an entirely different business now!"
+>
+> Founder of an advertising agency, early adopter, December 2026
+
+[See what changed in three of our own meetings](https://os.ellipsesapp.ai/#meetings).
 
 ## The one-minute tour
 
 https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
+
+## One board for everything you owe
+
+<a href="https://os.ellipsesapp.ai/#board"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/board.webp" alt="Open Loops HQ with made-up items. A cursor approves three recommendations, types two short answers and presses Send 5. The items come back as drafts ready, a reply ready to paste, a logged decision and a recommendation. Nothing was sent to anyone." width="100%"></a>
+
+Open Loops HQ puts everything a person owes and is owed in one place, with a recommendation on each item, so they can clear a dozen items with a few clicks and one Send. That Send hands your answers to Claude. It never emails anyone. [Click through it yourself](https://os.ellipsesapp.ai/#board), or [read how it works](learn/14-the-desktop.md).
+
+## One company, one way of using Claude
+
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/how-it-fits.webp" alt="Diagram. Your sources (mail, calendar, chat, transcripts, store, task board) feed one set of rules: the company rulebook, your instructions and shared skills. The rules steer the scheduled runs. The morning brief and evening debrief reach you, and you press Send. A task board and shared files sit underneath." width="100%">
+
+On its own, each person's Claude knows only what that person told it. Here, every Claude reads the same company rulebook before it does anything, then that person's own rules, then the task in front of it. Scheduled runs prepare each person's day. Nothing reaches another person until a human sends it.
+
+## Every draft shows its sources
+
+<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/a-draft.webp" alt="Example draft with made-up names. A red block at the top, for you, holds the draft's code, when to send it, the receipts for each fact with the time each was read, and the check's verdict. The email itself sits below. You delete the red block before sending." width="100%">
+
+Every claim a draft makes carries a receipt: where it came from and when it was read. A second Claude that has not seen the draft checks those receipts before anything is marked ready. [How receipts work](learn/04-receipts.md).
 
 ## What a day looks like
 
@@ -27,24 +63,6 @@ https://github.com/user-attachments/assets/5b3dae46-2f8c-4cd9-b73b-e1f0dfa7cc91
 | 4:30 pm | **Evening debrief** | Loops closed with proof, the drafts you still owe, notes for tomorrow |
 
 The times are examples. You set your own company clock ([how](learn/07-company-clock.md)).
-
-## One board for everything you owe
-
-<a href="https://os.ellipsesapp.ai/#board"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/board.webp" alt="Open Loops HQ with made-up items. A cursor approves three recommendations, types two short answers and presses Send 5. The items come back as drafts ready, a reply ready to paste, a logged decision and a recommendation. Nothing was sent to anyone." width="100%"></a>
-
-Open Loops HQ puts everything a person owes and is owed in one place, with a recommendation on each item, so they can clear a dozen items with a few clicks and one Send. That Send hands your answers to Claude. It never emails anyone. [Click through it yourself](https://os.ellipsesapp.ai/#board), or [read how it works](learn/14-the-desktop.md).
-
-## How it fits together
-
-<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/how-it-fits.webp" alt="Diagram. Your sources (mail, calendar, chat, transcripts, store, task board) feed one set of rules: the company rulebook, your instructions and shared skills. The rules steer the scheduled runs. The morning brief and evening debrief reach you, and you press Send. A task board and shared files sit underneath." width="100%">
-
-Every person's Claude reads the same company rulebook before it does anything, then that person's own rules, then the task in front of it. Scheduled runs prepare each person's day. Nothing reaches another person until a human sends it.
-
-## Every draft shows its sources
-
-<img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/a-draft.webp" alt="Example draft with made-up names. A red block at the top, for you, holds the draft's code, when to send it, the receipts for each fact with the time each was read, and the check's verdict. The email itself sits below. You delete the red block before sending." width="100%">
-
-Every claim a draft makes carries a receipt: where it came from and when it was read. A second Claude that has not seen the draft checks those receipts before anything is marked ready. [How receipts work](learn/04-receipts.md).
 
 ## Watch the films
 

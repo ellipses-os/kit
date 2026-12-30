@@ -12,6 +12,7 @@ What the original build learned in the five days after 0.8. No new chapters, and
 - Runs: `tasks/morning-brief.md` can pick out one useful alert from a sender you filter; `tasks/reference-refresh.md` checks that an item's public page is live.
 - `learn/10-what-broke.md`: eight new rows. `learn/questions.md`: two new questions (57 and 58).
 - The front page, chapter pictures and film links from Dec 24 are now in the download too.
+- Dec 30: a new front page and [home page](https://os.ellipsesapp.ai) that start with the problems this solves. The rules and templates didn't change.
 
 ### Upgrading from 0.8
 
