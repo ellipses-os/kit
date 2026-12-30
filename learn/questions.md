@@ -1,6 +1,6 @@
 # Starter question bank
 
-Fifty-six questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
+Fifty-eight questions on the kit's chapters, for `build/BUILD_YOUR_COURSE.md`. Each has one right answer, a reason, and the chapter it comes from. Reword them into your own vocabulary and clock, and add questions from your own company rules: those teach more than any generic set.
 
 All names in the scenarios are invented.
 
@@ -475,3 +475,21 @@ Answer: C. Urgent work someone else does is Hand off, however important it is.
 - D) The app asks the writer to confirm twice
 
 Answer: B. A code works only for its own request, campaign and planned monthly spend.
+
+## Alarms and connectors (`03-daily-rhythm.md`, `10-what-broke.md`)
+
+**57.** An alarm says a supply will run out on March 3. Omar replies, "I'm on it, more is coming." What clears the alarm?
+- A) Omar's reply, since he owns the order
+- B) The order showing in the purchasing system
+- C) A confirmed ship date or a tracking number
+- D) A week with no further messages
+
+Answer: C. An order with no confirmed date counts as not coming, and a promise doesn't clear an alarm.
+
+**58.** Lena adds a new connector on Tuesday. Her Monday report, set up a month ago, needs it. What should she do?
+- A) Nothing, since scheduled tasks pick up new connectors by themselves
+- B) Turn the task off and on again
+- C) Check whether the task lists the connector, and create it again if it doesn't
+- D) Paste the connector's address into the prompt
+
+Answer: C. In the original build, a task made before the connector was added didn't have it, and turning the task on again didn't add it.

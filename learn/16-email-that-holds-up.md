@@ -46,6 +46,7 @@ Rules for this route:
 - Draft, update, get and list tools only. Never the platform's send, reply, forward or delete tools, and never a raw API write.
 - A draft is always edited through the route that made it, and its CODE line ends "| via {platform}".
 - A reply passes the thread ID and no subject, and a reply draft may be edited in place: Claude reads the full current body and sends it back with only the asked lines changed.
+- Pass the thread ID again on every edit. In the original build, an update without it dropped the reply out of its conversation. Check the thread on the re-read.
 - After an edit, the re-read must show the same attachment count, or Claude stops and tells the person.
 - Everything else in the draft rules still holds: code, red first line, CODE and WRITE lines, the receipts check.
 - Scheduled runs stay on the provider's own connector until their prompts are updated and tested.

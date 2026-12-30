@@ -33,7 +33,7 @@ Pick the ones that fit your sources. Each takes one or two tool calls.
 2. Totals add up: the parts in the run match the total the source reports, within rounding.
 3. Same period: every figure in a comparison covers the same dates and time zone.
 4. Same currency: see the rule above.
-5. No double count: channels or accounts that overlap are counted once.
+5. No double count: channels or accounts that overlap are counted once, and records are counted by their own ID. Some tools list one record several times, for example a review once for every size of the product.
 6. Plausible range: a figure more than {N} times its 4-week average is held and checked before it's written.
 7. Right source: the figure came from the primary on this map, not a cross-check.
 8. Labeled: the figure carries its source and data-through date.
@@ -42,5 +42,11 @@ Pick the ones that fit your sources. Each takes one or two tool calls.
 
 1. Add the connector.
 2. Add a line to this map: what it answers, whether it's primary or a cross-check, and its traps.
-3. Bump the rules version.
-4. Only then let a run read it.
+3. Note which account, store or region the tool opens on by default. Every pull names the one you want; never rely on the default.
+4. Note how far behind it runs: the date of its newest record, not the date you looked.
+5. Note who may connect it, if the plan is by seat (section 1, "Tools with seats").
+6. Bump the rules version.
+7. Check that each scheduled task that needs it lists the connector. A task made before the connector was added won't have it (section 9).
+8. Only then let a run read it.
+
+Before you save a starting figure to measure a change against, count it twice in two ways. A wrong starting figure makes a good change look like a failure months later.

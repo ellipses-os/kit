@@ -14,7 +14,8 @@ READ
 2. "{OPEN_LOOPS_DOC}", "{WORKING_NOTES}", and today's CODE, WRITE, DROPPED and AUTOCLOSE lines in the runs log.
 3. Today's calendar. For each meeting: the agenda link (Agendas/{today}/ in {SHARED_FOLDER}, the organizer's "Live page:" link), or for a two-person meeting the agenda page linked in the invite.
 4. A fresh task board query of {PERSON_NAME}'s incomplete tasks: overdue, due today, due in the next 2 business days.
-5. If lanes are on (company rules 0.2): files created since this brief's previous run in each Readouts/{lane}/ folder {PERSON_NAME} can open.
+5. Useful alerts from senders your inbox filter skips, if you have any: {SENDER and exact SUBJECT, e.g. a review tool's low-rating alert}. Search for them on their own, list only those, and keep skipping everything else from that sender.
+6. If lanes are on (company rules 0.2): files created since this brief's previous run in each Readouts/{lane}/ folder {PERSON_NAME} can open.
 
 DO
 - Record each new loop once in "{OPEN_LOOPS_DOC}" under company rules section 4. Messages are tracked by drafts, waits by watch lines, and only real work or decisions become tasks, created only for {PERSON_NAME}.

@@ -15,7 +15,7 @@ WINDOW
 From the start of the last "Reference refresh finished" line in the runs log to now. Monday covers the weekend.
 
 SWEEP
-- Every fact on the page that a system owns: query that system (the data source map decides which). If the repository has a facts register ({FACTS_PATH}, e.g. ops/facts.md), check every fact in it, every run, not only the ones that look recent.
+- Every fact on the page that a system owns: query that system (the data source map decides which). If the repository has a facts register ({FACTS_PATH}, e.g. ops/facts.md), check every fact in it, every run, not only the ones that look recent. For anything the page calls on sale or available, check that its public page is live too; an active status with stock isn't enough.
 - Mail, chat, verbatim transcripts (meeting-sources order) and task-board changes in the window that touch the page's topics. Read the whole transcript on a topic, not the first mention.
 
 TIERS

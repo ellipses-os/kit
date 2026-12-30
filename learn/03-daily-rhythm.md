@@ -32,6 +32,25 @@ Runs the receipts gate on every open draft and emails the owner only when someth
 
 One run that turns the week's task-board movement into a status update for the team meeting. This is the one run that may post for a person, and only for its owner, who edits it before the meeting.
 
+## When something needs its own alarm
+
+A brief is good at telling you about your day. It's a poor place for a warning, because a warning at the bottom of a long email reads like everything else in it. In the original build, the low-stock warning had no message of its own, and an item got close to running out while its status still said "OK".
+
+Give something its own email only when a missed day costs money and someone can still do something about it. Then hold the alarm to these rules:
+
+- **One problem per email.** The subject names the thing, the place and the date it goes wrong. It's never folded into a brief.
+- **No date means no.** An order, a delivery or a fix with no confirmed date counts as not coming. That "OK" counted stock that was on order with no ship date.
+- **Only something written clears it.** A confirmed ship date, a tracking number, a system that shows it done. "I'm on it" doesn't.
+- **It repeats on a schedule you set:** the day it appears, then weekly, then every workday once the last day to act is close.
+- **Three emails at most,** worst first, with any others listed in the last one. More than that and people stop opening them.
+- **It says so when all is well.** One line a week with how many things it checked and how many it couldn't read, so silence never means the alarm is broken. A partial read never reports "all clear".
+- **One alarm for each problem.** Once the new one has run clean for two weeks, take the old warning out of the brief.
+- **Review it after a month.** If more than one in four was a false alarm, change the thresholds or turn it off.
+
+Like every run, it emails only its own person. If two people need it, each runs their own copy, and the rules say which one acts.
+
+The original build wrote these rules on Dec 29, 2026 and had not yet run an alarm built on them, so treat the numbers as starting points.
+
 ## What every run does, without exception
 
 - First line: append "started" with the time, the rules versions it read and its prompt version to the owner's runs log.

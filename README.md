@@ -8,7 +8,7 @@
   <a href="learn/00-start-here.md"><img src="https://raw.githubusercontent.com/ellipses-os/kit/main/.github/images/button-start.webp" alt="Start here" height="47"></a>
 </p>
 
-A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.
+A free kit for running a small company on Claude, so that every open loop keeps moving and people still press Send themselves. It's plain text files: rules, prompts and short chapters, with no code to install. Version 0.8.1.
 
 ## The one-minute tour
 

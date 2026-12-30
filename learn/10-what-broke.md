@@ -27,6 +27,10 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | A chat couldn't fire or pause a scheduled task | A person presses Run now and pauses tasks; plan the handover for it |
 | Rapid automated searches tripped a site's rate limit | Space requests out, cap them per run, and stop the moment a check appears; never try to get around it |
 | A search of a downloaded document found nothing because the text came back encoded | Read documents with a tool that returns plain text; "not found" in undecoded text is no answer |
+| The low-stock warning lived inside a daily brief, and an item got close to running out while its status said "OK", because the status counted stock on order with no ship date | A warning that costs money gets its own email, and no date means not coming (`03-daily-rhythm.md`) |
+| A scheduled task couldn't use a connector added after the task was created, and turning the task on again didn't add it | Create the task again, check that it lists the connector, then turn the old one off |
+| An inbox filter that skipped a noisy vendor also skipped its one useful kind of alert | One separate search for that alert's exact subject; the sender stays filtered everywhere else |
+| A daily run couldn't save one of its files because it was over the storage connector's upload limit | Split large files before saving, and check the saved sizes |
 
 ## Drafts and sending
 
@@ -78,6 +82,8 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | A disagreement went to the owner before anyone asked the system | Escalation order: ask the system first |
 | A checker read an archived rules file and passed a stale rule | The checker follows the same exact-title, parent-folder lookup |
 | A figure for a team page was counted twice and the gate caught the difference | Every figure on a shared page goes through the gate, even ones that look obvious |
+| A starting figure was too high because the tool listed one review once for every size of the product | Count records by their own ID, and check a starting figure two ways before measuring against it (`configure/DATA_SOURCE_MAP.template.md`) |
+| A connector opened on another country's store by default | Every pull names its account, store or region |
 
 ## Sites and pages
 
@@ -87,6 +93,7 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | A reference page went stale between monthly edits | A weekday run publishes proven facts and holds the rest (`12-publish-or-hold.md`) |
 | A monthly meeting deck kept showing an old figure and covered numbers nobody acted on | A monthly page built from live data, numbers only as exceptions (`11-team-rituals.md`) |
 | A drag-and-drop deploy hung halfway and left a site half-updated | After the first deploy, every change goes through the repository |
+| An item was taken off the online store and the hub kept calling it on sale, because the run read only its stock | The run also checks that the item's page is live |
 | An old "current as of" date at the top of the hub made people think every page was stale | Pages show the last check, not the first draft (`17-the-hub.md`) |
 | A jump in a launch's figures was read as demand; it was a batch of review units | Every figures card carries a line of context |
 | The host's own branch address served the hub's home page, figures included, with no sign-in | A host-side check that answers only on your own address and only with the gate's signed token, old deploys deleted, tested with curl (`build/HOST_IT_PRIVATELY.md`) |
@@ -111,6 +118,7 @@ Every rule in this kit came from a failure. These are the general lessons, witho
 | Chat has no drafts Claude can fill, so chat replies were described instead of written | Every chat reply comes as a copy block with a link to the conversation |
 | Nobody can approve hundreds of single customer emails, and early batches went out from an account outside the rules | Customer batches through a helpdesk: saved list and template, samples approved, 2 first, then batches of 20, every ticket tagged |
 | Drafts carried the same lead-ins, labels and closers in every message, which gave away who drafted them | House habits, removed by the final writing pass |
+| Editing a reply through the connector platform dropped it out of its conversation | Pass the thread ID on every edit, and check it on the re-read (`16-email-that-holds-up.md`) |
 | People hunted for the right chat to paste a note into, and sometimes picked the wrong one | Handoffs carry the destination's name, link and the exact text; a chat link comes from search, never from memory |
 
 ## The desktop

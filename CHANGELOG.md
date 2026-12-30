@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.8.1 (2026-12-29)
+
+What the original build learned in the five days after 0.8. No new chapters, and nothing to rebuild.
+
+- Alarms that get noticed (`learn/03-daily-rhythm.md`, section 9): when a warning deserves its own email, and the rules that keep it from being ignored. New, and not yet run in the original build.
+- Connectors in scheduled tasks (section 9): a task made before a connector was added doesn't have it.
+- Data sources (`configure/DATA_SOURCE_MAP.template.md`): name the store or region in every pull, count records by their own ID, note how far behind a tool runs, and check a starting figure two ways.
+- Tools with seats (section 1): who may connect a tool whose plan covers named people, and where its findings may go.
+- Email through a connector platform (`learn/16-email-that-holds-up.md`, section 7): pass the thread ID on every edit.
+- Runs: `tasks/morning-brief.md` can pick out one useful alert from a sender you filter; `tasks/reference-refresh.md` checks that an item's public page is live.
+- `learn/10-what-broke.md`: eight new rows. `learn/questions.md`: two new questions (57 and 58).
+- The front page, chapter pictures and film links from Dec 24 are now in the download too.
+
+### Upgrading from 0.8
+
+1. Added a connector since you set up your scheduled tasks? Open each task that needs it and check that it's listed.
+2. If you draft through a connector platform, add the thread ID line to your rules (section 7).
+3. Add "Connectors in scheduled tasks" (9) and, if they fit, "Alarms" (9) and "Tools with seats" (1).
+4. Optional: add the alert line to your morning brief prompt, and the live-page check to your refresh.
+
 ## 0.8 (2026-12-24)
 
 What the original build added in the three days after 0.7: a faster, more useful Open Loops HQ, one acting lead per readout, links on every handoff, an honest rule for sizing competitors, one standard model for scheduled tasks, meeting-page additions, and an optional way to let named people change ad campaigns through Claude.
